@@ -14,10 +14,11 @@
 🚀 DevOps Engineer with **3+ years of experience** in building **secure, scalable, and highly available cloud infrastructures**.
 
 🔧 I specialize in:
-- CI/CD automation
-- Kubernetes & container orchestration
+- Cloud Deployment & Management
+- CI/CD Automation
+- Kubernetes & Container Orchestration
 - Infrastructure as Code (Terraform)
-- Monitoring & observability
+- Monitoring & Observability
 
 💡 I love converting **complex infrastructure problems into clean, automated solutions** that scale effortlessly.
 
@@ -80,22 +81,11 @@
 
 ---
 
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TaukirKatava&theme=radical&no-frame=true"/>
-</p>
-
----
-
 ### ✍️ Dev Quote
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"/>
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=TaukirKatava&color=12"/>
-</p>
 
 <!-- Crafted with ❤️ by Taukir | Powered by GPRM -->
